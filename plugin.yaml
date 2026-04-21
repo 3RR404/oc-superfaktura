@@ -1,0 +1,5 @@
+plugin:
+  name: 'okle.superfaktura::lang.plugin.name'
+  description: 'okle.superfaktura::lang.plugin.description'
+  author: 'Okle'
+  icon: oc-icon-file-text-o

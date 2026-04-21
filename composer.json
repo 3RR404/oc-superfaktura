@@ -1,0 +1,24 @@
+{
+    "name": "okle/superfaktura-plugin",
+    "type": "october-plugin",
+    "description": "No description provided yet...",
+    "keywords": [
+        "october",
+        "cms",
+        "invoice",
+        "ecommerce",
+        "order",
+        "plugin"
+    ],
+    "authors": [
+        {
+            "name": "Jan Michel",
+            "email": "ejohny89@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^7.4 || ^8.0",
+        "composer/installers": "~1.0",
+        "superfaktura/apiclient": "^1.0"
+    }
+}

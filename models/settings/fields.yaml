@@ -1,0 +1,14 @@
+fields:
+    email:
+        label: API Email
+        type: text
+    api_key:
+        label: API Key
+        type: text
+    company_id:
+        label: Company ID
+        type: text
+    auto_create:
+        label: Auto create invoice after paid
+        type: switch
+        default: true
